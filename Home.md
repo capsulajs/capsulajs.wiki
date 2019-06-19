@@ -2,4 +2,4 @@
 
 CapsulaJS project is main goal is to make decentralized frontend development **easy**.
 
-HUBLINK
+[CapsulaHub](https://github.com/capsulajs/capsulajs/wiki/CapsulaHub)
