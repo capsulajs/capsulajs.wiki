@@ -21,16 +21,32 @@ CapsulaHub is not an App that support a specific flow, CapsulaHub is a platform 
 CapsulaHub is a extendable platform with core values around visibility & collaboration, fast development and a **run time** that it will be very easy to create your own services, widgets, flows and enable collaboration.
 
 # Requirements
-* Run locally easily with only NodeJS and Modern browser as dependency (in the future we might check stand alone binary or electron)
-* Easy option to build for deployment to standard HTTP hosting (CDN)
+## Run
+CapuslaHub is a static web page, SPA, that can be integrate with local or remote: services, components, widgets are any other artifacts.
+- The application should be able run on any modern browser
+- The application should be able run on standard HTTP hosting (CDN)
+- The user should be able to run the application locally with only nodejs as dependency
+- In the future we might check stand alone binary or electron
+## Workspace
+Workspace is CapsulaHub project, a place that the user can run all of his artifacts integrate it with each other and CapsulaHub itself. Each 
+* Workspace should be able to load any kind of artifacts that can be run on browser
+* Artifacts can be loaded from any standard HTTP hosting
 * Ability to run local & remote artifacts by it self without need to span additional servers manually 
-* Pipeline integration
-* Layout / grid and possibility to render artifacts. It's very common to need IDE like canvas that allow the user to customized it and static on that the creator will decide on it for the user.  
+* Layout / grid and possibility to render artifacts. It's very common to need IDE like canvas that allow the user to customized it and static on that the creator will decide on it for the user. 
 * Ability to decouple CapsulaHub and the artifacts, when there is an error in any artifact the Hub and non-depended should be able to continue to work  
 * Easy to find errors in artifacts and catch integration problems
-* Easy to manage and pass configuration
+* Workspace will provide **optional** integration points for: Getting config, Render, Register Service and consume a service. 
+* The workspace must able to load artifacts **as is** without any requirements from the user
+* The workspace will provide integration to develop team pipeline via Env Service so it will be very easy to create apps that reflected the develop process
 * TBD Sharing
-* TBD authentication and authorization, should be plug-able and easy to integrate not provided
-* UI toolkit - in case the user want to use same look and feel and should be able to use the same UI framework as
-we. The UI toolkit should comprehensive for fast quick and good looking UI development 
+* UI toolkit - in case the user want to use same look and feel and should be able to use the same UI framework as we. The UI toolkit should comprehensive for fast quick and good looking UI development
+
+## configuration
+CapsulaHub is highly configurable. CapsulaHub should support getting config via files, HTTP and through custom remote service. Any artifact that run on CapsulaHub should be able to use this ability
+* Artifacts should be able to create|read|update|delete|list configuration
+* Hub and artifacts should be isolated from each other
+* TBD manage configuration 
+
+# TBD authentication and authorization, should be plug-able and easy to integrate not provided
+
 
