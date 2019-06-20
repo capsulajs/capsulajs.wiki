@@ -12,14 +12,13 @@ CapsulaHub Goals are:
 - Encourage collaboration between the teams
 
 ## What is CapsulaHub?
+CapsulaHub is a extendable platform with core values around visibility & collaboration, fast development and a **run time** that it will be very easy to create your own services, widgets, flows and enable collaboration.
 
 CapsulaHub is meant to be the center of the development, Hub for your artifects the one place everyone can see what is going on and contribute.
 
 ![image](https://user-images.githubusercontent.com/4359435/50424217-8e177100-0869-11e9-9ead-9fe69c026b4f.png)
 
-CapsulaHub is not an App that support a specific flow, CapsulaHub is a platform part of CapsulaJS ecosystem, a micro front-end **run-time environment**. CapsulaHub take into consideration that every rule,team and organization are different we can't assume we know best.
-
-CapsulaHub is a extendable platform with core values around visibility & collaboration, fast development and a **run time** that it will be very easy to create your own services, widgets, flows and enable collaboration.
+CapsulaHub is not an App that, CapsulaHub is a platform for teams and organization creating there unique Apps according to their needs.
 
 # Requirements
 ## Run
