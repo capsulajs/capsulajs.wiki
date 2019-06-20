@@ -4,7 +4,7 @@ CapsulaHub is part of CapsulaJS project, it is one of CapsulaJS pillars but it c
 
 After we started working with micro-frontends we discovered something is missing. We could write micro-frontends simple, small, independent and isolated but we often saw that not always everything running as expected. Even with high test coverage during when getting to the complete application not all the micro-frontends playing well together like you would expected. The problem was multiplying when we started to work with more teams. The overhead became unbearable, lots of different bits scattered all over like tests, examples, samples, demos, documentation etc. Communication & collaboration inside the team become very hard especially with roles inside E2E feature team and impossible out side of the team. We had to build a lot of tools like sandbox, dashboards, utilities, admins etc.    
       
-CapsulaHub came from those pains in order to serve those "mini organization" independent teams and the organization made such a teams and create holistic organization with viability and collaboration, reduce overhead and create application fast utilizing the existing micro frontends/services.  
+CapsulaHub came from those pains in order to serve those "mini organization" independent teams and the organization made such a teams and create holistic organization with visibility and collaboration, reduce overhead and create application fast utilizing the existing micro frontends/services.  
 
 ![micro frontends architecture in practice - reversim 8 10](https://user-images.githubusercontent.com/4359435/50424202-63c5b380-0869-11e9-8d7b-d0c66699d8d6.jpg)
 
@@ -19,6 +19,7 @@ CapsulaHub is meant to be the center of the development, Hub for your artifacts 
 # Requirements
 ## Application
 CapuslaHub application is a static web page, SPA that can be lunch from CLI or deploy to and CDN
+The application itself is an application shell _[1](https://developers.google.com/web/fundamentals/architecture/app-shell)_ beside the "shell" at this moment application will include a single page "workspace"
 - The application should be able run on any modern browser
 - The application should be able run on standard HTTP hosting (CDN)
 - The user should be able to run the application locally with only nodejs as dependency
