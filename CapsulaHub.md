@@ -43,8 +43,8 @@ Workspace is CapsulaHub project, a place that the user can run all of his artifa
 * UI toolkit - in case the user want to use same look and feel and should be able to use the same UI framework as we. The UI toolkit should comprehensive for fast quick and good looking UI development
 
 
-**integration points**
-Workspace will provide **optional**  for: 
+**integration points**  
+Workspace will provide **optional**  intergrtions for:  
 * Configuration, 
 * Rendering, 
 * Register Service and consume a service. 
