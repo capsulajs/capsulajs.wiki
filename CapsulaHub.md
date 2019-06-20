@@ -7,9 +7,9 @@ One of the biggest pains of micro-frontends is that you don't have run time envi
 ![micro frontends architecture in practice - reversim 8 10](https://user-images.githubusercontent.com/4359435/50424202-63c5b380-0869-11e9-8d7b-d0c66699d8d6.jpg)
 
 CapsulaHub Goals are:
-Reduce the pain of microservices as much as possible
-Create application fast using hub as infra
-Encourage collaboration between the teams
+- Reduce the pain of microservices as much as possible by creating run time environment
+- Create application fast using hub as infra
+- Encourage collaboration between the teams
 
 ## What is CapsulaHub?
 
