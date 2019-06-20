@@ -2,7 +2,7 @@
 ## Background
 CapsulaHub is part of CapsulaJS project, it is one of CapsulaJS pillars but it can be used stand alone.
 
-One of the biggest pains of micro-frontends is that you don't have run time environment and you are force to wait for application in other to interact or integrate with the different peaces. Also on microservices run time environment is limited because you can't interact with it in flexible and comfortable way
+One of the biggest pains of micro-frontends is that you don't have run time environment and you are force to wait for application in other to interact or integrate with the different peaces. Also microservices run time environment are limited because you can't interact with it in flexible and comfortable way.Beside that it's expensive to create tools and utilities
 
 ![micro frontends architecture in practice - reversim 8 10](https://user-images.githubusercontent.com/4359435/50424202-63c5b380-0869-11e9-8d7b-d0c66699d8d6.jpg)
 
