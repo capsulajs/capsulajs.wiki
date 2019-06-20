@@ -18,7 +18,7 @@ CapsulaHub is meant to be the center of the development, Hub for your artifects 
 
 ![image](https://user-images.githubusercontent.com/4359435/50424217-8e177100-0869-11e9-9ead-9fe69c026b4f.png)
 
-CapsulaHub is not an App that, CapsulaHub is a platform for teams and organization creating there unique Apps according to their needs.
+CapsulaHub is not an App, CapsulaHub is a platform for teams and organization creating there unique Apps according to their needs.
 
 # Requirements
 ## Run
