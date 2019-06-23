@@ -10,9 +10,12 @@ CapsulaHub came from those pains in order to serve those "mini organization" ind
 
 
 ## What is CapsulaHub?
-CapsulaHub is a extendable platform with core values around visibility & collaboration, fast development and a **run time** for your services, widgets, flows and collaborate.
+CapsulaHub is the center of the development, Hub for your artifacts the one place everyone can see what is going on and contribute.
 
-CapsulaHub is meant to be the center of the development, Hub for your artifacts the one place everyone can see what is going on and contribute.
+CapsulaHub is a extendable platform with core values in those topics: 
+- **Runtime** for your services, components, widgets, flows etc
+- visibility & collaboration
+- Fast development
 
 ![image](https://user-images.githubusercontent.com/4359435/50424217-8e177100-0869-11e9-9ead-9fe69c026b4f.png)
 
